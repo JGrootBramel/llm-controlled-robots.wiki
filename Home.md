@@ -13,7 +13,9 @@ A short Project-Description can be found at https://digital-sciences.de/projects
 
 | Due Date | Task | Assignee |
 |----|----|----|
-|31.10.2025 |  |  |
+|31.10.2025 | Look into RAI  | Colin Shah |
+|31.10.2025 | Look into ROSA | KK Joost |
+|31.10.2025 | Install simulation | Everyone |
 |31.10.2025 |  |  |
 |31.10.2025 |  |  |
 |31.10.2025 |  |  |
